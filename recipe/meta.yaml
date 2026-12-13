@@ -1,4 +1,4 @@
-{% set version = "0.5.2" %}
+{% set version = "0.6.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/billboarder_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/billboarder/billboarder_{{ version }}.tar.gz
-  sha256: e07f0b35680d8e29bedf8caa0d5ea3d35052caf569d37a8dbf6513bb947c5ecc
+  sha256: 7ac0040e1aab3511566282e59e510899d595bdc61cdf13acee34af2068874f9e
 
 build:
   number: 0
