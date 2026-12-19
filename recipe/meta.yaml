@@ -3,7 +3,7 @@
 
 package:
   name: r-billboarder
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ac0040e1aab3511566282e59e510899d595bdc61cdf13acee34af2068874f9e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
